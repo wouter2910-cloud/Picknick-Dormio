@@ -1,0 +1,667 @@
+﻿<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samen op Pad — Dormio Resort Maastricht</title>
+  <meta name="description" content="Stap de Sint Pietersberg op met een ambachtelijke picknickbox vol Limburgse smaken. Samen op Pad — het nieuwe belevenisconcept van Dormio Resort Maastricht." />
+  <script src="assets/tailwind-config.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/shared.js"></script>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="bg-creme">
+
+  <!-- Header injection -->
+  <div id="header-mount"></div>
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <section class="relative min-h-screen flex items-end pb-20 overflow-hidden hero-grain" style="background-color:#2D2925;">
+    <!-- Hero background image -->
+    <img
+      src="https://placehold.co/1600x900/2d2925/4a5d43?text=Sint+Pietersberg+%E2%80%94+Maastricht"
+      alt="Sint Pietersberg"
+      class="absolute inset-0 w-full h-full object-cover mix-blend-luminosity opacity-60"
+      style="filter: saturate(0.8) brightness(0.75);"
+    />
+    <!-- Gradient overlay -->
+    <div class="hero-overlay absolute inset-0"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-40 w-full">
+      <div class="max-w-3xl">
+        <span class="section-eyebrow text-white/60" style="color:rgba(255,255,255,0.6);">Dormio Resort Maastricht</span>
+        <h1 class="font-display text-white mb-6 hero-h1" style="font-size: clamp(3rem, 7vw, 5.5rem); letter-spacing: -0.03em; line-height: 1.08;">
+          Bourgondisch genieten<br />
+          <em class="not-italic" style="color:#F0EBE0;">op de Sint Pietersberg</em>
+        </h1>
+        <p class="text-white/75 text-lg leading-relaxed mb-10 max-w-xl font-body">
+          Pak een ambachtelijke picknickbox vol lokale Limburgse smaken, volg de wandelroute en ontdek de berg op jouw tempo — samen.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="boxen.html" class="btn-primary text-base px-7 py-3.5">
+            Kies jouw box
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="mystery-box.html" class="btn-ghost text-base px-7 py-3.5">
+            🔒 Mystery Box
+          </a>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/40 text-xs font-body">
+        <span class="uppercase tracking-widest text-[10px]">Scroll</span>
+        <div class="w-px h-10 bg-white/20 relative overflow-hidden">
+          <div class="absolute top-0 w-full bg-white/50 animate-bounce" style="height:40%;animation-duration:1.4s;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       USP STRIPE — 4 kenmerken
+  ══════════════════════════════════════════ -->
+  <div class="usp-stripe">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4">
+        <div class="usp-item" data-reveal>
+          <span class="text-2xl mb-3">🌿</span>
+          <span class="text-sm font-semibold font-body mb-1">100% Lokaal</span>
+          <span class="text-white/50 text-xs font-body">Limburgse producenten, eerlijk & ambachtelijk</span>
+        </div>
+        <div class="usp-item" data-reveal>
+          <span class="text-2xl mb-3">🎒</span>
+          <span class="text-sm font-semibold font-body mb-1">Kant-en-klaar</span>
+          <span class="text-white/50 text-xs font-body">Afhalen bij de receptie, direct de berg op</span>
+        </div>
+        <div class="usp-item" data-reveal>
+          <span class="text-2xl mb-3">♻️</span>
+          <span class="text-sm font-semibold font-body mb-1">Duurzame verpakking</span>
+          <span class="text-white/50 text-xs font-body">Herbruikbare RPET-koeltas, zero waste doel</span>
+        </div>
+        <div class="usp-item" data-reveal>
+          <span class="text-2xl mb-3">🗺️</span>
+          <span class="text-sm font-semibold font-body mb-1">Route inbegrepen</span>
+          <span class="text-white/50 text-xs font-body">Wandelkaart & Meet the Makers-verhalen</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       INTRO — zigzag blok 1 (tekst links, beeld rechts)
+  ══════════════════════════════════════════ -->
+  <section class="py-24 bg-creme">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="zigzag-row">
+        <div data-reveal>
+          <span class="section-eyebrow">Het concept</span>
+          <h2 class="font-display text-ink mb-5" style="font-size: clamp(2rem, 4vw, 3rem);">
+            Stap buiten.<br/>Proef Limburg.
+          </h2>
+          <p class="text-stone leading-relaxed mb-5">
+            Samen op Pad is méér dan een picknickbox. Het is een complete beleving: van de ambachtelijke producten van lokale Limburgse makers, tot de rustgevende wandelroute over de Sint Pietersberg met zijn mergelgrotten en weidse vergezichten.
+          </p>
+          <p class="text-stone leading-relaxed mb-8">
+            Of je nu geniet van een koffie met vlaai bij zonsondergang, of samen de Mystery Trail oplost — elk moment op de berg verdient de beste Limburgse smaken.
+          </p>
+          <a href="over.html" class="btn-secondary">Meer over het concept</a>
+        </div>
+        <div class="img-card" data-reveal style="height:480px;">
+          <img
+            src="https://placehold.co/800x480/4a5d43/FAF6EE?text=Limburgse+heuvels+%26+wandelaars"
+            alt="Wandelaars op de Sint Pietersberg"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute bottom-6 left-6 right-6 z-10">
+            <div class="bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-card flex items-center gap-3">
+              <span class="text-2xl">🌾</span>
+              <div>
+                <div class="text-xs text-stone font-body uppercase tracking-wider mb-0.5">Meet the Makers</div>
+                <div class="text-sm font-semibold text-ink font-body">Lokale producenten van de Sint Pietersberg</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       BOX DEMO — visuele showcase open boxen
+  ══════════════════════════════════════════ -->
+  <section class="py-24" style="background:#F0EBE0;" id="boxen">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="text-center mb-14" data-reveal>
+        <span class="section-eyebrow">De picknickboxen</span>
+        <h2 class="font-display text-ink" style="font-size: clamp(2rem, 4vw, 3rem);">Vier boxen, één berg</h2>
+        <p class="text-stone mt-4 max-w-lg mx-auto font-body">Van een snel koffie-en-vlaaimentje tot een uitgebreide gezinsbox — altijd samengesteld met lokale Limburgse producenten.</p>
+      </div>
+
+      <!-- Box 1: Samen Genieten -->
+      <div class="card mb-8 overflow-hidden" data-reveal>
+        <div class="grid grid-cols-1 lg:grid-cols-5">
+          <!-- Foto/visueel -->
+          <div class="lg:col-span-2 relative" style="min-height:260px; background: linear-gradient(135deg,#B5654A,#8F4A33);">
+            <img src="https://placehold.co/600x400/B5654A/FAF6EE?text=Samen+Genieten" alt="Samen Genieten box" class="w-full h-full object-cover absolute inset-0 mix-blend-multiply opacity-60" />
+            <div class="relative z-10 p-8 h-full flex flex-col justify-end">
+              <span class="text-white/70 text-xs font-body uppercase tracking-widest mb-2">Box 1 · 2 personen</span>
+              <h3 class="font-display text-white text-3xl mb-1" style="letter-spacing:-0.02em;">Samen Genieten</h3>
+              <div class="font-display text-white/90 text-4xl mt-2" style="letter-spacing:-0.03em;">€24,95</div>
+            </div>
+            <div class="absolute top-5 right-5 text-4xl z-10">🧡</div>
+          </div>
+          <!-- Inhoud demo -->
+          <div class="lg:col-span-3 p-7">
+            <div class="text-xs font-semibold uppercase tracking-widest text-stone font-body mb-4">Wat zit er in?</div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🍞</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Desembrood</div>
+                <div class="text-[10px] text-stone mt-0.5">Bisschopsmolen</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🧀</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Kaas 150g</div>
+                <div class="text-[10px] text-stone mt-0.5">Mildershoof</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🥩</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Charcuterie 100g</div>
+                <div class="text-[10px] text-stone mt-0.5">Kusters</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🍇</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Fruit & crackers</div>
+                <div class="text-[10px] text-stone mt-0.5">Seizoensgebonden</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🧈</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Boter & spread</div>
+                <div class="text-[10px] text-stone mt-0.5">Artisanaal</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">💧</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Water 2×</div>
+                <div class="text-[10px] text-stone mt-0.5">0,5 l</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🗺️</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Wandelroute</div>
+                <div class="text-[10px] text-stone mt-0.5">Meet the Makers</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🎒</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Praktisch pakket</div>
+                <div class="text-[10px] text-stone mt-0.5">Servetten &amp; tas</div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between flex-wrap gap-3">
+              <div class="text-xs text-stone font-body">✓ Koppels &amp; vrienden · ✓ 55-plussers · ✓ RPET-koeltas inbegrepen</div>
+              <a href="boxen/samen-genieten.html" class="btn-primary text-sm px-5 py-2.5">Bekijk &amp; bestel</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 2: Op Avontuur -->
+      <div class="card mb-8 overflow-hidden" data-reveal>
+        <div class="grid grid-cols-1 lg:grid-cols-5">
+          <div class="lg:col-span-3 p-7 order-2 lg:order-1">
+            <div class="text-xs font-semibold uppercase tracking-widest text-stone font-body mb-4">Wat zit er in?</div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5">
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🍞</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Groot desembrood</div>
+                <div class="text-[10px] text-stone mt-0.5">Bisschopsmolen</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🧀</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Kaas 200g</div>
+                <div class="text-[10px] text-stone mt-0.5">Mildershoof</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🥩</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Charcuterie 150g</div>
+                <div class="text-[10px] text-stone mt-0.5">Kusters</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🍎</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Fruit &amp; 4 snacks</div>
+                <div class="text-[10px] text-stone mt-0.5">Zoete verrassingen</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🥤</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">4 drankjes</div>
+                <div class="text-[10px] text-stone mt-0.5">2 spreads incl.</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🔍</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Speurtocht</div>
+                <div class="text-[10px] text-stone mt-0.5">Kids-versie</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🗺️</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Wandelroute</div>
+                <div class="text-[10px] text-stone mt-0.5">Meet the Makers</div>
+              </div>
+              <div class="text-center p-3 bg-sand rounded-xl">
+                <div class="text-2xl mb-1">🎒</div>
+                <div class="text-xs font-semibold text-ink font-body leading-tight">Praktisch pakket</div>
+                <div class="text-[10px] text-stone mt-0.5">Volledig ingepakt</div>
+              </div>
+            </div>
+            <div class="flex items-center justify-between flex-wrap gap-3">
+              <div class="text-xs text-stone font-body">✓ Gezinnen · ✓ Vriendengroepen · ✓ Speurtocht voor kinderen</div>
+              <a href="boxen/op-avontuur.html" class="btn-primary text-sm px-5 py-2.5">Bekijk &amp; bestel</a>
+            </div>
+          </div>
+          <div class="lg:col-span-2 relative order-1 lg:order-2" style="min-height:260px; background: linear-gradient(135deg,#333F2E,#4A5D43);">
+            <img src="https://placehold.co/600x400/4A5D43/FAF6EE?text=Op+Avontuur" alt="Op Avontuur" class="w-full h-full object-cover absolute inset-0 mix-blend-multiply opacity-60" />
+            <div class="relative z-10 p-8 h-full flex flex-col justify-end">
+              <span class="text-white/70 text-xs font-body uppercase tracking-widest mb-2">Box 2 · 4 personen</span>
+              <h3 class="font-display text-white text-3xl mb-1" style="letter-spacing:-0.02em;">Op Avontuur</h3>
+              <div class="font-display text-white/90 text-4xl mt-2" style="letter-spacing:-0.03em;">€44,95</div>
+            </div>
+            <div class="absolute top-5 right-5 text-4xl z-10">🗺️</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box 3 & 4: twee smalle kaarten naast elkaar -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <!-- Lunch voor Onderweg -->
+        <div class="card overflow-hidden" data-reveal>
+          <div class="h-32 relative flex items-end p-5" style="background:linear-gradient(135deg,#8F4A33,#B5654A);">
+            <img src="https://placehold.co/600x180/B5654A/FAF6EE?text=Lunch+voor+Onderweg" alt="Lunch voor Onderweg" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-50" />
+            <div class="relative z-10 flex items-end justify-between w-full">
+              <div>
+                <div class="text-white/60 text-[10px] uppercase tracking-widest font-body mb-0.5">Box 3 · Per persoon</div>
+                <h3 class="font-display text-white text-xl" style="letter-spacing:-0.02em;">Lunch voor Onderweg</h3>
+              </div>
+              <div class="text-right">
+                <div class="font-display text-white text-2xl" style="letter-spacing:-0.03em;">€14,95</div>
+                <div class="text-white/60 text-[10px] font-body">p.p.</div>
+              </div>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="grid grid-cols-4 gap-2 mb-4">
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">🥖</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Broodje keuze</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">🍇</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Fruit & snack</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">💧</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Water 0,5L</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">🎒</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Praktisch pakket</div>
+              </div>
+            </div>
+            <div class="flex gap-2 text-xs text-stone font-body mb-4 flex-wrap">
+              <span class="bg-terra/10 text-terra px-2 py-0.5 rounded-pill">Carpaccio</span>
+              <span class="bg-terra/10 text-terra px-2 py-0.5 rounded-pill">Zalm</span>
+              <span class="bg-terra/10 text-terra px-2 py-0.5 rounded-pill">Oude Kaas</span>
+              <span class="bg-terra/10 text-terra px-2 py-0.5 rounded-pill">Brie (vega)</span>
+            </div>
+            <a href="boxen/lunch-voor-onderweg.html" class="btn-primary text-sm w-full justify-center py-2.5 block text-center">Bekijk &amp; bestel</a>
+          </div>
+        </div>
+
+        <!-- Koffie & Vlaai -->
+        <div class="card overflow-hidden" data-reveal>
+          <div class="h-32 relative flex items-end p-5" style="background:linear-gradient(135deg,#333F2E,#6B8A62);">
+            <img src="https://placehold.co/600x180/4A5D43/FAF6EE?text=Koffie+%26+Vlaai+Moment" alt="Koffie en Vlaai" class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-50" />
+            <div class="relative z-10 flex items-end justify-between w-full">
+              <div>
+                <div class="text-white/60 text-[10px] uppercase tracking-widest font-body mb-0.5">Box 4 · 2 personen</div>
+                <h3 class="font-display text-white text-xl" style="letter-spacing:-0.02em;">Koffie &amp; Vlaai Moment</h3>
+              </div>
+              <div class="font-display text-white text-2xl" style="letter-spacing:-0.03em;">€12,95</div>
+            </div>
+          </div>
+          <div class="p-5">
+            <div class="grid grid-cols-5 gap-2 mb-4">
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">🥧</div>
+                <div class="text-[10px] text-ink font-body font-semibold">2× vlaai</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">☕</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Koffie/thee</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">🥛</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Melk & suiker</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">🥤</div>
+                <div class="text-[10px] text-ink font-body font-semibold">2 bekers</div>
+              </div>
+              <div class="text-center p-2 bg-sand rounded-lg">
+                <div class="text-xl mb-0.5">📍</div>
+                <div class="text-[10px] text-ink font-body font-semibold">Uitzichtkaart</div>
+              </div>
+            </div>
+            <div class="text-xs text-moss font-body mb-4 flex items-center gap-2">
+              <span>💡</span> Ook op de dag zelf te bestellen — geen reservering nodig
+            </div>
+            <a href="boxen/koffie-vlaai-moment.html" class="btn-primary text-sm w-full justify-center py-2.5 block text-center" style="background:#4A5D43;">Bekijk &amp; bestel</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-6" data-reveal>
+        <a href="boxen.html" class="btn-secondary">Bekijk alle boxen + add-ons</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       FIETSROUTE naar de Sint Pietersberg
+  ══════════════════════════════════════════ -->
+  <section class="py-20 bg-creme">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="zigzag-row reverse">
+        <!-- Visuele routekaart -->
+        <div data-reveal>
+          <div class="rounded-3xl overflow-hidden shadow-lifted" style="background:#1a2a1a; min-height:420px; position:relative;">
+            <!-- Achtergrond grid kaartpatroon -->
+            <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(74,93,67,0.15) 1px,transparent 1px),linear-gradient(90deg,rgba(74,93,67,0.15) 1px,transparent 1px);background-size:28px 28px;"></div>
+
+            <!-- SVG fietsroute illustratie -->
+            <svg viewBox="0 0 400 380" width="100%" height="100%" style="position:absolute;inset:0;" xmlns="http://www.w3.org/2000/svg">
+              <!-- Maas rivier hint -->
+              <path d="M280 0 Q300 100 290 200 Q280 300 295 380" stroke="#1B4F8B" stroke-width="18" fill="none" opacity="0.35" stroke-linecap="round"/>
+              <!-- Straten achtergrond hints -->
+              <line x1="40" y1="80" x2="220" y2="80" stroke="#2d4a2d" stroke-width="4" opacity="0.5"/>
+              <line x1="40" y1="160" x2="260" y2="160" stroke="#2d4a2d" stroke-width="4" opacity="0.5"/>
+              <line x1="120" y1="40" x2="120" y2="300" stroke="#2d4a2d" stroke-width="4" opacity="0.5"/>
+              <line x1="200" y1="60" x2="200" y2="280" stroke="#2d4a2d" stroke-width="4" opacity="0.5"/>
+              <!-- N278 label -->
+              <rect x="148" y="195" width="44" height="18" rx="4" fill="#d4a800" opacity="0.85"/>
+              <text x="170" y="208" text-anchor="middle" font-size="9" font-family="Inter,sans-serif" font-weight="700" fill="white">N278</text>
+
+              <!-- Fietsroute — oranje lijn -->
+              <path d="M55 65 Q55 65 85 65 Q110 65 120 80 Q130 95 120 130 Q115 150 120 160 Q130 175 155 175 Q185 175 200 175 Q215 175 220 195 Q225 215 215 235 Q208 248 210 265 Q212 278 210 290"
+                    stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0"/>
+
+              <!-- Startpunt — Maastricht Centrum -->
+              <circle cx="55" cy="65" r="10" fill="#f97316" opacity="0.9"/>
+              <circle cx="55" cy="65" r="5" fill="white"/>
+              <!-- Eindpunt — Dormio / Sint Pietersberg -->
+              <circle cx="210" cy="290" r="12" fill="#B5654A"/>
+              <text x="210" y="295" text-anchor="middle" font-size="10" font-family="sans-serif" fill="white">📍</text>
+
+              <!-- Via Regia label -->
+              <text x="55" y="52" font-size="8" font-family="Inter,sans-serif" fill="#a0c0a0" opacity="0.9">Via Regia</text>
+
+              <!-- Labels -->
+              <rect x="4" y="57" width="42" height="28" rx="6" fill="#f97316" opacity="0.9"/>
+              <text x="25" y="68" text-anchor="middle" font-size="6.5" font-family="Inter,sans-serif" font-weight="700" fill="white">START</text>
+              <text x="25" y="79" text-anchor="middle" font-size="6" font-family="Inter,sans-serif" fill="white">Centrum</text>
+
+              <rect x="218" y="278" width="60" height="28" rx="6" fill="#4A5D43" opacity="0.95"/>
+              <text x="248" y="289" text-anchor="middle" font-size="6.5" font-family="Inter,sans-serif" font-weight="700" fill="white">DORMIO</text>
+              <text x="248" y="300" text-anchor="middle" font-size="6" font-family="Inter,sans-serif" fill="white">Sint Pietersberg</text>
+
+              <!-- Apostelhoeve hint -->
+              <circle cx="155" cy="330" r="4" fill="#6B8A62" opacity="0.7"/>
+              <text x="155" y="345" text-anchor="middle" font-size="7" font-family="Inter,sans-serif" fill="#a0c0a0" opacity="0.8">Apostelhoeve</text>
+            </svg>
+
+            <!-- Info overlay -->
+            <div style="position:absolute;bottom:16px;left:16px;right:16px;">
+              <div style="background:rgba(250,246,238,0.95);backdrop-filter:blur(8px);border-radius:14px;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                <div style="display:flex;gap:16px;font-family:Inter,sans-serif;font-size:12px;">
+                  <span style="color:#7A6E65;">🚴 <strong style="color:#2D2925;">5,4 km</strong></span>
+                  <span style="color:#7A6E65;">⏱️ <strong style="color:#2D2925;">±19 min.</strong></span>
+                  <span style="color:#7A6E65;">↗️ <strong style="color:#2D2925;">Matig heuvelachtig</strong></span>
+                </div>
+                <span style="background:#4A5D43;color:white;font-size:10px;font-weight:700;padding:4px 10px;border-radius:9999px;font-family:Inter,sans-serif;">Fietsroute</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tekst + stappen -->
+        <div data-reveal>
+          <span class="section-eyebrow">Hoe kom ik er?</span>
+          <h2 class="font-display text-ink mb-4" style="font-size: clamp(1.8rem,3.5vw,2.8rem);">Op de fiets naar<br/>de Sint Pietersberg</h2>
+          <p class="text-stone leading-relaxed mb-6 font-body">
+            Dormio Resort Maastricht ligt op slechts <strong class="text-ink">5,4 km</strong> van het Maastrichtse stadscentrum. Op de fiets ben je er in zo'n 19 minuten — langs de historische Via Regia en door groen Maastricht.
+          </p>
+
+          <!-- Stappenvolgorde -->
+          <div class="space-y-3 mb-7">
+            <div class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-full bg-terra flex items-center justify-center text-white text-xs font-bold font-body flex-shrink-0 mt-0.5">1</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">Vertrek — Maastricht Centrum</div>
+                <div class="text-xs text-stone font-body">Start bij het station of de Vrijthof richting Via Regia (west)</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-full bg-terra flex items-center justify-center text-white text-xs font-bold font-body flex-shrink-0 mt-0.5">2</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">Via Regia → richting N278</div>
+                <div class="text-xs text-stone font-body">Volg de fietsroute door de Jekerwijk richting Cannerweg</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-full bg-terra flex items-center justify-center text-white text-xs font-bold font-body flex-shrink-0 mt-0.5">3</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">N278 → Cannerweg omhoog</div>
+                <div class="text-xs text-stone font-body">Langs de Apostelhoeve de berg op — het klimt kort maar lekker</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-7 h-7 rounded-full bg-moss flex items-center justify-center text-white text-xs font-bold font-body flex-shrink-0 mt-0.5">📍</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">Aankomst — Dormio Resort Maastricht</div>
+                <div class="text-xs text-stone font-body">Haal je box op bij de receptie en stap meteen door naar Fort Sint Pieter</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tip fietsverhuur -->
+          <div class="bg-moss/10 border border-moss/20 rounded-xl p-4 flex items-start gap-3 mb-6">
+            <span class="text-xl mt-0.5">🚴</span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-body mb-0.5">Geen eigen fiets?</div>
+              <div class="text-xs text-stone font-body">Voeg <strong>Fietsverhuur</strong> toe als add-on bij jouw box — wij regelen een fiets voor je. Vanaf €17,50 p.p.</div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <a href="bestellen.html" class="btn-primary">Bestel jouw box</a>
+            <a href="route.html" class="btn-secondary">Bekijk de wandelroute</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       MYSTERY BOX — featured zigzag (beeld links, tekst rechts)
+  ══════════════════════════════════════════ -->
+  <section class="py-24 bg-creme overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="zigzag-row reverse">
+        <!-- Tekst rechts (in reversed grid = visueel rechts) -->
+        <div data-reveal>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="mystery-lock">🔒</div>
+            <div>
+              <span class="section-eyebrow mb-0">Het geheim van</span>
+              <span class="block text-xs text-stone font-body">Vlaggenschip product</span>
+            </div>
+          </div>
+          <h2 class="font-display text-ink mb-5" style="font-size: clamp(2rem, 4vw, 3rem);">
+            Mystery Box<br/>
+            <em class="not-italic text-terra">Sint Pieter</em>
+          </h2>
+          <p class="text-stone leading-relaxed mb-5">
+            Elke box is anders. Onze slimme configurator stelt jouw persoonlijke borrelbox samen op basis van jouw groep, smaakvoorkeur en de graad van avontuur. Eén vaste prijs — oneindige beleving.
+          </p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-start gap-3 text-sm text-stone">
+              <span class="text-terra mt-0.5">✓</span>
+              Vijf geheime stops op de Sint Pietersberg, elk met een verrassing
+            </li>
+            <li class="flex items-start gap-3 text-sm text-stone">
+              <span class="text-terra mt-0.5">✓</span>
+              Een puzzelroute met een mysterieuze ontsluitcode aan het einde
+            </li>
+            <li class="flex items-start gap-3 text-sm text-stone">
+              <span class="text-terra mt-0.5">✓</span>
+              Dynamisch samengesteld: locaal, alcoholkeuze, kindervariant
+            </li>
+          </ul>
+          <div class="flex items-center gap-4 flex-wrap">
+            <a href="mystery-box.html" class="btn-primary text-base px-7 py-3.5">
+              🔒 Stel jouw box samen
+            </a>
+            <span class="font-display text-3xl text-ink" style="letter-spacing:-0.03em;">€49,95</span>
+          </div>
+        </div>
+        <!-- Beeld links -->
+        <div class="img-card" data-reveal style="height:500px; background: linear-gradient(135deg, #2D2925 0%, #4A5D43 100%);">
+          <img
+            src="https://placehold.co/800x500/2d2925/FAF6EE?text=Mystery+Trail+%E2%80%94+5+geheime+stops"
+            alt="Mystery Box Sint Pieter"
+            class="w-full h-full object-cover opacity-70"
+          />
+          <!-- Route-lijn illustratie -->
+          <div class="absolute inset-0 flex items-center justify-center z-10">
+            <div class="text-center">
+              <div class="text-6xl mb-4">🔒</div>
+              <div class="font-display text-white text-2xl font-bold">Het Geheim van Sint Pieter</div>
+              <div class="text-white/60 text-sm font-body mt-2">10,9 km · 5 stops · 1 code</div>
+            </div>
+          </div>
+          <!-- Price badge -->
+          <div class="absolute top-6 right-6 z-10 bg-terra text-white rounded-2xl px-4 py-2 text-center shadow-terra">
+            <div class="font-display text-2xl font-bold" style="letter-spacing:-0.02em;">€49,95</div>
+            <div class="text-xs text-white/80 font-body">Altijd dezelfde prijs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ROUTE PREVIEW — zigzag blok 3 (tekst links, beeld rechts)
+  ══════════════════════════════════════════ -->
+  <section class="py-24" style="background:#F0EBE0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="zigzag-row">
+        <div data-reveal>
+          <span class="section-eyebrow">De wandelroute</span>
+          <h2 class="font-display text-ink mb-5" style="font-size: clamp(2rem, 4vw, 3rem);">
+            10,9 km pure<br/>Sint Pietersberg
+          </h2>
+          <p class="text-stone leading-relaxed mb-6">
+            Van de historische vestingwerken van Fort Sint Pieter tot de ruïne van Hoeve Lichtenberg — de route leidt je langs de mooiste plekken van de berg, met bij elke stop een verhaal én een verrassing uit jouw box.
+          </p>
+          <!-- Mini route stops preview -->
+          <div class="space-y-3 mb-8">
+            <div class="flex items-center gap-3 bg-white rounded-2xl p-3 shadow-sm" data-reveal>
+              <div class="trail-dot w-10 h-10 text-base flex-shrink-0">🏰</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">Fort Sint Pieter</div>
+                <div class="text-xs text-stone font-body">Stop 1 — Mergel Wit / Apostelhoeve</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-2xl p-3 shadow-sm" data-reveal>
+              <div class="trail-dot w-10 h-10 text-base flex-shrink-0">🦉</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">Kiekoet Oehoevallei</div>
+                <div class="text-xs text-stone font-body">Stop 2 — Lokale honing</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 bg-white rounded-2xl p-3 shadow-sm" data-reveal>
+              <div class="trail-dot w-10 h-10 text-base flex-shrink-0" style="background:#B5654A;">⛏️</div>
+              <div>
+                <div class="text-sm font-semibold text-ink font-body">ENCI-groeve</div>
+                <div class="text-xs text-stone font-body">Stop 4 — Mergelblokskes</div>
+              </div>
+            </div>
+          </div>
+          <a href="route.html" class="btn-secondary">Ontdek de volledige route</a>
+        </div>
+        <div class="img-card" data-reveal style="height:480px;">
+          <img
+            src="https://placehold.co/800x480/4a5d43/FAF6EE?text=Sint+Pietersberg+kaart+en+route"
+            alt="Kaart Sint Pietersberg"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute bottom-6 left-6 right-6 z-10">
+            <div class="bg-white/95 backdrop-blur-sm rounded-2xl p-4 shadow-card">
+              <div class="flex justify-between text-sm font-body">
+                <div class="text-center">
+                  <div class="font-display text-xl text-ink">10,9</div>
+                  <div class="text-xs text-stone uppercase tracking-wide">km</div>
+                </div>
+                <div class="w-px bg-chalk"></div>
+                <div class="text-center">
+                  <div class="font-display text-xl text-ink">5</div>
+                  <div class="text-xs text-stone uppercase tracking-wide">stops</div>
+                </div>
+                <div class="w-px bg-chalk"></div>
+                <div class="text-center">
+                  <div class="font-display text-xl text-ink">2–3</div>
+                  <div class="text-xs text-stone uppercase tracking-wide">uur</div>
+                </div>
+                <div class="w-px bg-chalk"></div>
+                <div class="text-center">
+                  <div class="font-display text-xl text-ink">★ 4,9</div>
+                  <div class="text-xs text-stone uppercase tracking-wide">beoordeling</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CTA BANNER
+  ══════════════════════════════════════════ -->
+  <section class="py-20" style="background: linear-gradient(135deg, #2D2925 0%, #4A5D43 100%);">
+    <div class="max-w-4xl mx-auto px-6 text-center" data-reveal>
+      <span class="section-eyebrow text-white/50" style="color:rgba(255,255,255,0.5);">Klaar voor vertrek?</span>
+      <h2 class="font-display text-white mb-5" style="font-size: clamp(2rem, 4vw, 3rem);">
+        Bestel vandaag, morgen op pad
+      </h2>
+      <p class="text-white/60 mb-10 max-w-lg mx-auto font-body">
+        Afhalen bij de receptie van Dormio Resort Maastricht. Vooraf bestellen of op de dag zelf — wij zorgen voor de rest.
+      </p>
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a href="bestellen.html" class="btn-primary text-base px-8 py-4">Bestel jouw box</a>
+        <a href="mystery-box.html" class="btn-ghost text-base px-8 py-4">🔒 Mystery Box samenstellen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer injection -->
+  <div id="footer-mount"></div>
+
+  <script>
+    // Inject header & footer
+    document.getElementById('header-mount').innerHTML = renderHeader('home');
+    document.getElementById('footer-mount').innerHTML = renderFooter();
+    initHeader();
+    initReveal();
+  </script>
+</body>
+</html>
